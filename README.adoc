@@ -1,5 +1,6 @@
 ifndef::env-github[:icons: font]
-:toc: preamble
+:toc: macro
+:toc-title:
 :toclevels: 2
 :sectanchors:
 
@@ -15,6 +16,15 @@ Front door for isolation levels (overlay, fence, partition, guest) with lifetime
 link:https://github.com/openshellorg/isolate/issues[Report Bug] |
 link:https://github.com/openshellorg/isolate/issues[Request Feature] |
 link:https://docs.opensh.org/tools/isolate/index.html[Explore the docs]
+
+++++
+<details>
+<summary>Table of Contents</summary>
+++++
+toc::[]
+++++
+</details>
+++++
 
 == About The Project
 
