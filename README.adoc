@@ -4,18 +4,18 @@ ifndef::env-github[:icons: font]
 :toclevels: 2
 :sectanchors:
 
-image:https://img.shields.io/github/contributors/openshellorg/isolate.svg?style=for-the-badge[Contributors,link=https://github.com/openshellorg/isolate/graphs/contributors]
-image:https://img.shields.io/github/stars/openshellorg/isolate.svg?style=for-the-badge[Stars,link=https://github.com/openshellorg/isolate/stargazers]
-image:https://img.shields.io/github/issues/openshellorg/isolate.svg?style=for-the-badge[Issues,link=https://github.com/openshellorg/isolate/issues]
-image:https://img.shields.io/github/license/openshellorg/isolate.svg?style=for-the-badge[License,link=https://github.com/openshellorg/isolate/blob/main/LICENSE]
+image:https://img.shields.io/github/contributors/FreeCLI/isolate.svg?style=for-the-badge[Contributors,link=https://github.com/FreeCLI/isolate/graphs/contributors]
+image:https://img.shields.io/github/stars/FreeCLI/isolate.svg?style=for-the-badge[Stars,link=https://github.com/FreeCLI/isolate/stargazers]
+image:https://img.shields.io/github/issues/FreeCLI/isolate.svg?style=for-the-badge[Issues,link=https://github.com/FreeCLI/isolate/issues]
+image:https://img.shields.io/github/license/FreeCLI/isolate.svg?style=for-the-badge[License,link=https://github.com/FreeCLI/isolate/blob/main/LICENSE]
 
 = isolate
 
 Front door for isolation levels (overlay, fence, partition, guest) with lifetimes run, session, kept.
 
-link:https://github.com/openshellorg/isolate/issues[Report Bug] |
-link:https://github.com/openshellorg/isolate/issues[Request Feature] |
-link:https://docs.opensh.org/tools/isolate/index.html[Explore the docs]
+link:https://github.com/FreeCLI/isolate/issues[Report Bug] |
+link:https://github.com/FreeCLI/isolate/issues[Request Feature] |
+link:https://docs.freecli.org/tools/isolate/index.html[Explore the docs]
 
 ++++
 <details>
@@ -28,18 +28,18 @@ toc::[]
 
 == About The Project
 
-Part of the OpenShellOrg command-namespace work: the shell finds commands in a hierarchical, task-shaped namespace instead of searching `PATH`.
-Design seed: link:https://github.com/openshellorg/project-plans/blob/main/seeds/2026-10-26%20-%20virtualization-stack-front-door.md[project-plans seed]. Concept page: link:https://docs.opensh.org/open-shell-org/concept-command-namespace.html[Command namespace and context requests].
+Part of the FreeCLI command-namespace work: the shell finds commands in a hierarchical, task-shaped namespace instead of searching `PATH`.
+Design seed: link:https://github.com/FreeCLI/project-plans/blob/main/seeds/2026-10-26%20-%20virtualization-stack-front-door.md[project-plans seed]. Concept page: link:https://docs.freecli.org/freecli/concept-command-namespace.html[Command namespace and context requests].
 
 Status: scaffold only.
 
 == Related
 
-* https://github.com/openshellorg/command-namespace[command-namespace] - spec, schemas, registry library
-* https://github.com/openshellorg/name[name] - inspection and audit (`name which`, `name conflicts`)
-* https://github.com/openshellorg/install[install] - resolver front door
-* https://github.com/openshellorg/versions[versions] - version manager
-* https://github.com/openshellorg/isolate[isolate] - isolation levels front door
+* https://github.com/FreeCLI/command-namespace[command-namespace] - spec, schemas, registry library
+* https://github.com/FreeCLI/name[name] - inspection and audit (`name which`, `name conflicts`)
+* https://github.com/FreeCLI/install[install] - resolver front door
+* https://github.com/FreeCLI/versions[versions] - version manager
+* https://github.com/FreeCLI/isolate[isolate] - isolation levels front door
 
 == License
 
@@ -47,4 +47,4 @@ MIT - see link:LICENSE[].
 
 == Contact
 
-Open Shell Org - openshell@devcentr.org
+FreeCLI - openshell@devcentr.org
