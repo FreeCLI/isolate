@@ -1,1 +1,2 @@
 * xref:index.adoc[isolate]
+* xref:changelog.adoc[Changelog]
